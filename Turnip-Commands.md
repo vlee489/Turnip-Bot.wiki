@@ -2,25 +2,25 @@
 
 These are the commands to do with turnip price predictions.
 
-## Add Price: `>ap`
+## Add Price: `<ap`
 This command allows you to add the price the Nooklings give you
 to the turnip price predictor for today.
 
-Syntax `>ap time bells`
+Syntax `<ap time bells`
 - `time`: The time it the price you got was for. Either **AM** or **PM**
 - `bells`: The price your turnips will sell for.
 
-## Add Buy Price: `>setBuyPrice`
+## Add Buy Price: `<setBuyPrice`
 This allows you to set the price of the price you bought your turnips for
 from Daisy Mae.
 
-Syntax `>setBuyPrice bells`
+Syntax `<setBuyPrice bells`
 - `bells`: The price you bought your turnips for from Daisy Mae on **Your** island
 
-## Turnip Summary `>ts`
+## Turnip Summary `<ts`
 This allows you the see the turnip summary for the current week from the bot.
 
-Syntax `>ts`
+Syntax `<ts`
 
 Expected output
 ```
@@ -41,11 +41,11 @@ Expected output
 
 If you don't see anything, you may have given the bot invalid data through the week.
 
-## Add Specific Turnip Price `>addTurnipPrice`
+## Add Specific Turnip Price `<addTurnipPrice`
 Allows you to add the turnip sale price to the Nooklings
 on a specific day and time.
 
-syntax `>addTurnipPrice date time bells`
+syntax `<addTurnipPrice date time bells`
 - `date`: The date to add for
 - `time`: The time it the price you got was for. Either **AM** or **PM**
 - `bells`: The price your turnips will sell for.
