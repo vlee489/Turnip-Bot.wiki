@@ -2,7 +2,7 @@ Turnip bot wouldn't be possible with the help of the following libraries and ser
 
 - [discord.py](https://discordpy.readthedocs.io/en/latest/): The wrapper library for the Discord API in python
 - [Turnip Price algorithm](https://gist.github.com/Treeki/85be14d297c80c8b3c0a76375743325b): Initial reverse engineering works 
-- [Turnip by nanoNago](https://gitlab.com/nanoNago/turnips): Used for random calculations for turnip algorithm in python
+- [Turnips by nanoNago](https://gitlab.com/nanoNago/turnips): Used for random calculations for turnip algorithm in python
 - [Nookipedia](https://nookipedia.com/): The source of all the villager, critter, and fossil data.
 - **You** for using my bot.
 
