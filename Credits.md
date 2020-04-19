@@ -1,0 +1,11 @@
+Turnip bot wouldn't be possible with the help of the following libraries and services
+
+- [discord.py](https://discordpy.readthedocs.io/en/latest/): The wrapper library for the Discord API in python
+- [Turnip Price algorithm](https://gist.github.com/Treeki/85be14d297c80c8b3c0a76375743325b): Initial reverse engineering works 
+- [Turnip by nanoNago](https://gitlab.com/nanoNago/turnips): Used for random calculations for turnip algorithm in python
+- [Nookipedia](https://nookipedia.com/): The source of all the villager, critter, and fossil data.
+- **You** for using my bot.
+
+### Other Packages used
+- [AWS CLI](https://aws.amazon.com/cli/)
+- [AWS Boto3 SDK](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
