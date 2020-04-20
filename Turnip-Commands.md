@@ -24,7 +24,7 @@ Syntax `<ts`
 
 Expected output
 
-![A image with the output of the <ts command. If you're using a screen reader, take a look at using <tst that's made to have better screen reader support](https://vleedn.fra1.cdn.digitaloceanspaces.com/TurnipBot/predictions/113026708071821312-2020-04-20-19-01-12.png)
+![A image with the output of the <ts command. If you're using a screen reader, take a look at using <tst that's made to have better screen reader support](https://images-ext-1.discordapp.net/external/Je696dpTwb5QPrvwJ9xqFh-mvSvKWfhYanpDz5hsa2k/https/vleedn.fra1.cdn.digitaloceanspaces.com/TurnipBot/predictions/113026708071821312-2020-04-20-19-01-12.png?width=388&height=905)
 
 If you don't see anything, you may have given the bot invalid data through the week.
 
