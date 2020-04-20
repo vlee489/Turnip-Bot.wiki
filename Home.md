@@ -1,5 +1,9 @@
 Welcome to the Turnip-Bot wiki!
 
+# Adding Turnip Bot to your server
+[Click here to add the bot to your server.](https://discordapp.com/api/oauth2/authorize?client_id=701173984489635850&permissions=379968&scope=bot)
+[![Join](images/join.png)](https://discordapp.com/api/oauth2/authorize?client_id=701173984489635850&permissions=379968&scope=bot)
+
 # Command Categories
 - [Turnip Commands](https://github.com/vlee489/Turnip-Bot/wiki/Turnip-Commands)
 - [Lookup Commands](https://github.com/vlee489/Turnip-Bot/wiki/Lookup-Commands)
