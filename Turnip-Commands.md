@@ -20,7 +20,7 @@ Syntax `<setBuyPrice bells`
 ## Turnip Summary `<ts`
 This allows you the see the turnip summary for the current week from the bot.
 
-Syntax `<ts`
+Syntax `<tst`
 
 Expected output
 
