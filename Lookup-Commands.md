@@ -7,7 +7,7 @@ to the turnip price predictor for today.
 Syntax `<villager villagerName`
 - `villagerName`: The name of the villager you want to lookup
 
-## Lookup Critter '<critter`
+## Lookup Critter `<critter` (*BETA, will break*)
 Also known as `<bug` and `<fish`
 This allows you to look up bugs and fish and get a summary of
 the information about them.
