@@ -5,6 +5,7 @@ Turnip bot wouldn't be possible with the help of the following libraries and ser
 - [Turnips by nanoNago](https://gitlab.com/nanoNago/turnips): Used for random calculations for turnip algorithm in python
 - [Nookipedia](https://nookipedia.com/): The source of all the villager, critter, and fossil data.
 - **You** for using my bot.
+- [pyJokes](https://pyjok.es/): All your bad programmer jokes as a service.
 
 ### Other Packages used
 - [AWS CLI](https://aws.amazon.com/cli/)
