@@ -20,7 +20,7 @@ Syntax `<setBuyPrice bells`
 ## Turnip Summary `<ts`
 This allows you the see the turnip summary for the current week from the bot.
 
-Syntax `<tst`
+Syntax `<ts`
 
 Expected output
 
@@ -32,7 +32,7 @@ If you don't see anything, you may have given the bot invalid data through the w
 This allows you the see the turnip summary for the current week from the bot as a text code block in Discord.
 This is made more for screen reader users.
 
-Syntax `<ts`
+Syntax `<tst`
 
 Expected output
 
