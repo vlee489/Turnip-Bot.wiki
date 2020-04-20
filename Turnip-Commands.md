@@ -23,20 +23,33 @@ This allows you the see the turnip summary for the current week from the bot.
 Syntax `<ts`
 
 Expected output
+
+![A image with the output of the <ts command. If you're using a screen reader, take a look at using <tst that's made to have better screen reader support](https://vleedn.fra1.cdn.digitaloceanspaces.com/TurnipBot/predictions/113026708071821312-2020-04-20-19-01-12.png)
+
+If you don't see anything, you may have given the bot invalid data through the week.
+
+## Turnip Summary as Text `<tst`
+This allows you the see the turnip summary for the current week from the bot as a text code block in Discord.
+This is made more for screen reader users.
+
+Syntax `<ts`
+
+Expected output
+
 ```
-    Time            Price €[Low:High]       Likely €[Low:High]      Odds% 
-    Monday_AM:      81                      81                      100.00%
-    Monday_PM:      77                      77                      100.00%
-    Tuesday_AM:     72                      72                      100.00%
-    Tuesday_PM:     68                      68                      100.00%
-    Wednesday_AM:   115                     115                     100.00%
-    Wednesday_PM:   106                     106                     100.00%
-    Thursday_AM:    140                     140                     100.00%
-    Thursday_PM:    147                     147                     100.00%
-    Friday_AM:      [125, 146]              [139, 146]              54.66%
-    Friday_PM:      [36, 90]                [40, 81]                86.52%
-    Saturday_AM:    [32, 87]                [35, 79]                89.03%
-    Saturday_PM:    [28, 84]                [31, 76]                88.15%
+    Time            Price(Bells)  Likely(bells) Odds(%)
+    Monday_AM       36 - 154      66 - 72       11.55%
+    Monday_PM       66            66            100.00%
+    Tuesday_AM      55 - 154      61 - 62       8.31% 
+    Tuesday_PM      44 - 154      99 - 126      49.09%
+    Wednesday_AM    45 - 219      125 - 126     3.44% 
+    Wednesday_PM    36 - 220      126           1.48% 
+    Thursday_AM     36 - 220      126           1.32% 
+    Thursday_PM     36 - 220      126           1.29% 
+    Friday_AM       32 - 220      126           1.21% 
+    Friday_PM       28 - 220      126           1.14% 
+    Saturday_AM     23 - 220      99 - 126      2.46% 
+    Saturday_PM     19 - 219      99            1.40% 
 ```
 
 If you don't see anything, you may have given the bot invalid data through the week.
