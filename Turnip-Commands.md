@@ -28,6 +28,22 @@ Expected output
 
 If you don't see anything, you may have given the bot invalid data through the week.
 
+## Turnip Summary `<tsgraph`
+This allows you the see the turnip summary for the current week as a 2 part graph.
+
+* Purple is the total price range
+* Green in the expected price range
+* These can overlap if they are the same.
+* The right-hand side is the chance prediction for the expected price range.
+
+Syntax `<tsgraph` or `<tsg`
+
+Expected output
+
+![Graphed turnip summary](https://images-ext-1.discordapp.net/external/omWKaqV4y0SWbVpZCTa3PdLEPtis8eFni4DdSlzIYHw/https/vleedn.fra1.cdn.digitaloceanspaces.com/TurnipBot/predictions/Graph113026708071821312-2020-04-21-16-08-29.png)
+
+If you don't see anything, you may have given the bot invalid data through the week.
+
 ## Turnip Summary as Text `<tst`
 This allows you the see the turnip summary for the current week from the bot as a text code block in Discord.
 This is made more for screen reader users.
