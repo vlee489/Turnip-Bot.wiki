@@ -75,6 +75,6 @@ Allows you to add the turnip sale price to the Nooklings
 on a specific day and time.
 
 syntax `<addTurnipPrice date time bells`
-- `date`: The date to add for
+- `date`: The date to add for in the following format `DD/MM/YYYY`
 - `time`: The time it the price you got was for. Either **AM** or **PM**
 - `bells`: The price your turnips will sell for.
