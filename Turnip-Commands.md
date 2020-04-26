@@ -85,3 +85,5 @@ that might be causing an issue with getting a Turnip Summary.
 
 It works backwards from the last day you gave it and then deletes the price data we have on file
 until we can generate a valid summary.
+
+syntax `<rid`
