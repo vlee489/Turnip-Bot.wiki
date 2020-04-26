@@ -11,4 +11,4 @@ Welcome to the Turnip-Bot wiki!
 - [Other Commands](https://github.com/vlee489/Turnip-Bot/wiki/Other-Commands)
 
 # Install and system Documentation
-*Coming Soon*
+- [System Setup](https://github.com/vlee489/Turnip-Bot/wiki/System-Setup)
