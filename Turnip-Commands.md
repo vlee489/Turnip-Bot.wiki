@@ -78,3 +78,10 @@ syntax `<addTurnipPrice date time bells`
 - `date`: The date to add for in the following format `DD/MM/YYYY`
 - `time`: The time it the price you got was for. Either **AM** or **PM**
 - `bells`: The price your turnips will sell for.
+
+## Remove Invalid Data  `<rid`
+This command allows you to ask the bot to remove data in your turnip price tacker
+that might be causing an issue with getting a Turnip Summary.
+
+It works backwards from the last day you gave it and then deletes the price data we have on file
+until we can generate a valid summary.
