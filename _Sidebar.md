@@ -5,6 +5,7 @@
 
 # Install & Operation
 - [System Setup](https://github.com/vlee489/Turnip-Bot/wiki/System-Setup)
+- [Global Messaging](https://github.com/vlee489/Turnip-Bot/wiki/Global-Messaging)
 
 # Misc
 - [credits](https://github.com/vlee489/Turnip-Bot/wiki/Credits)
