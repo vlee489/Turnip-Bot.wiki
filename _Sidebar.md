@@ -6,6 +6,7 @@
 # Help
 - [FAQ](https://github.com/vlee489/Turnip-Bot/wiki/Frequently-Asked-Questions)
 - [Discord Support Server](https://discord.gg/JPrC6c2)
+- [Data Stored and Requests for copy and deletion](https://github.com/vlee489/Turnip-Bot/wiki/Data-Stored-&-Requests---Deletion)
 
 # Install & Operation
 - [System Setup](https://github.com/vlee489/Turnip-Bot/wiki/System-Setup)
