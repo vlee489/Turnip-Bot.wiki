@@ -3,6 +3,10 @@
 - [Lookup Commands](https://github.com/vlee489/Turnip-Bot/wiki/Lookup-Commands)
 - [Other Commands](https://github.com/vlee489/Turnip-Bot/wiki/Other-Commands)
 
+# Help
+- [FAQ](https://github.com/vlee489/Turnip-Bot/wiki/Frequently-Asked-Questions)
+- [Discord Support Server](https://discord.gg/JPrC6c2)
+
 # Install & Operation
 - [System Setup](https://github.com/vlee489/Turnip-Bot/wiki/System-Setup)
 - [Global Messaging](https://github.com/vlee489/Turnip-Bot/wiki/Global-Messaging)
