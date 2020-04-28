@@ -7,6 +7,7 @@ Welcome to the Turnip-Bot wiki!
 
 # Help
 - [FAQ](https://github.com/vlee489/Turnip-Bot/wiki/Frequently-Asked-Questions)
+- [Data Stored and Requests for copy and deletion](https://github.com/vlee489/Turnip-Bot/wiki/Data-Stored-&-Requests---Deletion)
 - [Discord Support Server](https://discord.gg/JPrC6c2)
 
 # Command Categories
