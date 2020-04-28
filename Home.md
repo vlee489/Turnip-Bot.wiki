@@ -5,6 +5,10 @@ Welcome to the Turnip-Bot wiki!
 
 [![Join](https://raw.githubusercontent.com/vlee489/Turnip-Bot/master/images/join.png)](https://discordapp.com/api/oauth2/authorize?client_id=701173984489635850&permissions=379968&scope=bot)
 
+# Help
+- [FAQ](https://github.com/vlee489/Turnip-Bot/wiki/Frequently-Asked-Questions)
+- [Discord Support Server](https://discord.gg/JPrC6c2)
+
 # Command Categories
 - [Turnip Commands](https://github.com/vlee489/Turnip-Bot/wiki/Turnip-Commands)
 - [Lookup Commands](https://github.com/vlee489/Turnip-Bot/wiki/Lookup-Commands)
