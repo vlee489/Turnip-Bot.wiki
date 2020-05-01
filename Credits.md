@@ -10,3 +10,9 @@ Turnip bot wouldn't be possible with the help of the following libraries and ser
 ### Other Packages used
 - [AWS CLI](https://aws.amazon.com/cli/)
 - [AWS Boto3 SDK](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
+
+### Pet Photos from
+vlee489#5801
+Cyrus 0w0 ;3#7545
+Tressa#4177
+Kaii#8441
