@@ -1,15 +1,15 @@
 Turnip bot wouldn't be possible with the help of the following libraries and services
 
 - [discord.py](https://discordpy.readthedocs.io/en/latest/): The wrapper library for the Discord API in python.
-- [Turnip Price algorithm](https://gist.github.com/Treeki/85be14d297c80c8b3c0a76375743325b): Initial reverse engineering works .
+- [Turnip Price algorithm](https://gist.github.com/Treeki/85be14d297c80c8b3c0a76375743325b): Initial reverse engineering works.
 - [Turnips by nanoNago](https://gitlab.com/nanoNago/turnips): Used for random calculations for turnip algorithm in python.
 - [Nookipedia](https://nookipedia.com/): The source of all the villager, critter, and fossil data.
+- [Maku](https://twitter.com/makubob): Creator of [async-nookipedia](https://github.com/makupi/async-nookipedia) that's used as a backbone for the lookupAPI as well as the DM with hit on how to code the bot better 😅.
+- [Data Spreadsheet for Animal Crossing New Horizons](https://docs.google.com/spreadsheets/d/13d_LAJPlxMa_DubPTuirkIV4DERBMXbrWQsmSh8ReK4): Source of data not coming from Nookipedia.
+- [acnhcdn](https://acnhcdn.com/): CDN for images for some lookup commands
 - [pyJokes](https://pyjok.es/): All your bad programmer jokes as a service.
-- **You** for using my bot.
 
-### Other Packages used
-- [AWS CLI](https://aws.amazon.com/cli/)
-- [AWS Boto3 SDK](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html)
+- **You** for using my bot.
 
 ### Pet Photos from
 - vlee489#5801
