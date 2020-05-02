@@ -16,3 +16,4 @@ Turnip bot wouldn't be possible with the help of the following libraries and ser
 - Cyrus 0w0 ;3#7545
 - Tressa#4177
 - Kaii#8441
+- Infin#4055
