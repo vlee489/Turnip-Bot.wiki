@@ -11,4 +11,8 @@ This set of data exists for each week you give data for.
 These requests can currently be DMed to **vlee489#5801** on Discord. 
 
 # Automated data deletion
-[Current in the works with issue #29](https://github.com/vlee489/Turnip-Bot/issues/29)
+You can use the bot itself to delete data by issuing the following command
+
+`<deleteData`
+
+**This is not reversible!** When you delete data you will delete data from the database and it can't be undeleted. 
