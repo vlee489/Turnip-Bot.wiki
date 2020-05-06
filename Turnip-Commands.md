@@ -31,7 +31,7 @@ Syntax `<ts [Date]`
 
 Expected output
 
-![A image with the output of the <ts command. If you're using a screen reader, take a look at using <tst that's made to have better screen reader support](hhttps://cdn.vlee.me.uk/TurnipBot/Documentation/ts.png)
+![Tturnip summary]((hhttps://cdn.vlee.me.uk/TurnipBot/Documentation/ts.png)
 
 If you don't see anything, you may have given the bot invalid data through the week.
 
@@ -96,6 +96,7 @@ Syntax `<getPrice [Date]`
 - `[Date]`: **Optional** You can override the default with your own date in the format `DD/MM/YYYY`
 
 Expected output:
+
 ![List of prices given](https://cdn.vlee.me.uk/TurnipBot/Documentation/gp.png)
 
 ## Remove a Price you've entered `<removePrice`
