@@ -31,7 +31,7 @@ Syntax `<ts [Date]`
 
 Expected output
 
-![Tturnip summary]((hhttps://cdn.vlee.me.uk/TurnipBot/Documentation/ts.png)
+![Tturnip summary](https://cdn.vlee.me.uk/TurnipBot/Documentation/ts.png)
 
 If you don't see anything, you may have given the bot invalid data through the week.
 
