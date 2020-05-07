@@ -17,3 +17,5 @@ Turnip bot wouldn't be possible with the help of the following libraries and ser
 - Tressa#4177
 - Kaii#8441
 - Infin#4055
+- Joshualake10#0731
+- DayKat#0651
