@@ -16,7 +16,7 @@ You'll need either of these's (*Or any other S3 compatible Object Storage servic
 - [AWS S3](https://aws.amazon.com/s3/?nc2=h_ql_prod_st_s3)
 - [Digital Ocean Spaces](https://www.digitalocean.com/products/spaces/)
 
-This acts as a staging point for Turnip Summaries images for Discord Embeds, Discord will cache the image on their end after you send off the embed to the guild, so you can delete the files on your object storage ever 1h or so. [This can be set up as a part of AWS S3](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/create-lifecycle.html).
+This acts as a staging point for Turnip Summaries images for Discord Embeds, Discord will cache the image on their end after you send off the embed to the guild. You may want to set up automatic deletion of files to keep what you store under control,[This can be set up as a part of AWS S3](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/create-lifecycle.html).
 
 It's also **highly** recommended in a production environment to have some sort of CDN or caching for your object storage. Turnip Bot itself uses Cloudflare in front of the AWS S3 bucket. This should absorb about 80% of image requests being made for files.
 
