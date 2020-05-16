@@ -60,7 +60,7 @@ This acts as a staging point for Turnip Summaries images for Discord Embeds, Dis
 
 ```nanorc
 # Following are Discord Authentication
-# discord_Token = 
+discord_Token = 
 
 # AWS DynamoDB configuration
 turnipDB_Table = turnipPrices
