@@ -1,5 +1,7 @@
 So you have an issue with getting your Turnip Summary to show 😣 . Here's some steps you can do to try and fix the issue yourself.
 
+**Bot doesn't work for the first week you buy turnips on your own island!** This is just because of how Animal Crossing's price algorithm works, I've yet to add the ability to calculate first week prices to the bot at the current time.
+
 ### `<removeInvalidData` isn't smart!
 The way `<removeInvalidData` works is that it removes prices form your turnip summary, till you get a report showing, it can't pick out individual prices and remove them.
 
