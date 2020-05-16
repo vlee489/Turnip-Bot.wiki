@@ -55,27 +55,26 @@ This acts as a staging point for Turnip Summaries images for Discord Embeds, Dis
 
 2. Install requirements using for the system with `pip install -r requirements.txt`
 
-3. Configure your auth.py file to look like the following with keys in the speech marks.
+3. Create a `.env` file with the following
 
-*warning: We're in the middle of moving to dotenv with `.env` file to deal with these variables Be warned, this will change*
 
-```python
+```nanorc
 # Following are Discord Authentication
-# discord_Token = ""
+# discord_Token = 
 
 # AWS DynamoDB configuration
-turnipDB_Table = "turnipPrices"
+turnipDB_Table = turnipPrices
 
 # DigitalOcean Storage Spaces / AWS S3 bucket configuration
-endpoint_url = ""
-aws_access_key_id = ""
-aws_secret_access_key = ""
-aws_region_name = ''
-aws_bucket = ""
-CDNLink = ""
+endpoint_url = 
+aws_access_key_id = 
+aws_secret_access_key = 
+aws_region_name = 
+aws_bucket = 
+CDNLink = 
 
 # Nookipedia Private API
-nookipedia_API_key = ""
+nookipedia_API_key = 
 ```
 
 4. you can now start the program with `python3.8 main.py`
