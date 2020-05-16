@@ -24,4 +24,4 @@ If you get no proper graph from this website, the bot will also fail to make a S
 
 Notes 
 - `<ap` and `setBuyPrice` will overwrite any prices down for the day already
-- <rid` is not magic it won't fix most issues.
+- `<rid` is not magic it won't fix most issues, only really good for removing data you accidentally added.
