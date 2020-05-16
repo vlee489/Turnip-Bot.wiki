@@ -16,10 +16,10 @@ You'll need either of these's (*Or any other S3 compatible Object Storage servic
 - [AWS S3](https://aws.amazon.com/s3/?nc2=h_ql_prod_st_s3)
 - [Digital Ocean Spaces](https://www.digitalocean.com/products/spaces/)
 
+This acts as a staging point for Turnip Summaries images for Discord Embeds, Discord will cache the image on their end after you send off the embed to the guild, so you can delete the files on your object storage ever 1h or so. [This can be set up as a part of AWS S3](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/create-lifecycle.html).
+
 Then there are the APIs needed.
 - [Nookipedia Private API](https://nookipedia.com/api/): Used for lookup endpoints.
-
-This acts as a staging point for Turnip Summaries images for Discord Embeds, Discord will cache the image on their end after you send off the embed to the guild, so you can delete the files on your object storage ever 1h or so. [This can be set up as a part of AWS S3](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/create-lifecycle.html).
 
 # DynamoDB Setup
 
