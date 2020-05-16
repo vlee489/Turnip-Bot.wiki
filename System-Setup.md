@@ -35,7 +35,7 @@ Then there are the APIs needed.
    - Select `Add sort key`
    - Sort key: `weekBegining` (*String*)
 
-![Setup screenshot](https://vleedn.fra1.digitaloceanspaces.com/TurnipBot/Documentation/Create%20DB.png)
+![Setup screenshot](https://cdn.vlee.me.uk/TurnipBot/Documentation/Create%20DB.png)
 
 4. The create `Create` if you want to use default settings, if not I'll walk you through how to set up to use free tier now.
 
@@ -49,7 +49,7 @@ Then there are the APIs needed.
 
 9. Click Create.
 
-![DB setup prams](https://vleedn.fra1.digitaloceanspaces.com/TurnipBot/Documentation/DB%20Setup.png)
+![DB setup prams](https://cdn.vlee.me.uk/TurnipBot/Documentation/DB%20Setup.png)
 
 # Server Setup
 
