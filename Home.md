@@ -7,6 +7,7 @@ Welcome to the Turnip-Bot wiki!
 
 # Help
 - [FAQ](https://github.com/vlee489/Turnip-Bot/wiki/Frequently-Asked-Questions)
+- [Timezones](https://github.com/vlee489/Turnip-Bot/wiki/Timezones)
 - [Fix an invalid price set](https://github.com/vlee489/Turnip-Bot/wiki/Fixing-an-Invalid-Price)
 - [Data Stored and Requests for copy and deletion](https://github.com/vlee489/Turnip-Bot/wiki/Data-Stored-&-Requests---Deletion)
 - [Discord Support Server](https://discord.gg/JPrC6c2)
