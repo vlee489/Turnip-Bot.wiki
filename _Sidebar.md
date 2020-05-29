@@ -5,6 +5,7 @@
 
 # Help
 - [FAQ](https://github.com/vlee489/Turnip-Bot/wiki/Frequently-Asked-Questions)
+- [Timezones](https://github.com/vlee489/Turnip-Bot/wiki/Timezones)
 - [Fixing an invalid data set](https://github.com/vlee489/Turnip-Bot/wiki/Fixing-an-Invalid-Price)
 - [Discord Support Server](https://discord.gg/JPrC6c2)
 - [Data Stored and Requests for copy and deletion](https://github.com/vlee489/Turnip-Bot/wiki/Data-Stored-&-Requests---Deletion)
