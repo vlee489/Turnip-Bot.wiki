@@ -28,3 +28,8 @@ Syntax `<stats`
 Get credits for the bot
 
 Syntax `<credits`
+
+## Pets `<pet`
+Get a pet pic
+
+Syntax `<pet`
