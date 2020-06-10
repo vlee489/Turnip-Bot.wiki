@@ -1,3 +1,13 @@
+# Set Timezone `<setTimezone`
+You Can set your timezone to be where you are, Default it's set to UK (GMT/BST)
+
+Usage
+```
+<setTimezone timezone
+```
+
+`timezone`: A valid timezone, see the list bellow
+
 # Timezones
 This is the list of timezones that Turnip Bot supports, if you do not set one, your will default to Europe/London
 
