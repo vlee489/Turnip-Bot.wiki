@@ -20,3 +20,4 @@ Turnip bot wouldn't be possible with the help of the following libraries and ser
 - Joshualake10#0731
 - DayKat#0651
 - ndv99#3704
+- Skye♪#6666
